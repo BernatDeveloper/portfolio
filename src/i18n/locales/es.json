@@ -29,6 +29,10 @@
     "HIVE": {
       "sub": "Organización colaborativa en tiempo real",
       "desc": "App de organización colaborativa en tiempo real. Crea salas protegidas con contraseña y comparte calendario, listas, notas y marcadores con vista previa de enlaces, sin cuentas ni registro."
+    },
+    "SALTARÍN": {
+      "sub": "El primer salto",
+      "desc": "Plataformas 2D de salto y dash: 8 mundos, 65 niveles, jefes y caras B. JavaScript puro, jugable en el navegador e instalable como PWA."
     }
   },
 

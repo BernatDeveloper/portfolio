@@ -29,6 +29,10 @@
     "HIVE": {
       "sub": "Real-time collaborative organization",
       "desc": "Real-time collaborative organization app. Create password-protected rooms and share a calendar, lists, notes and bookmarks with link previews, no accounts or sign-up."
+    },
+    "SALTARÍN": {
+      "sub": "The First Leap",
+      "desc": "2D jump-and-dash platformer: 8 worlds, 65 levels, bosses and B-sides. Plain JavaScript, playable in the browser and installable as a PWA."
     }
   },
 

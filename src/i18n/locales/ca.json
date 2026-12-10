@@ -29,6 +29,10 @@
     "HIVE": {
       "sub": "Organització col·laborativa en temps real",
       "desc": "App d'organització col·laborativa en temps real. Crea sales protegides amb contrasenya i comparteix calendari, llistes, notes i marcadors amb previsualització d'enllaços, sense comptes ni registre."
+    },
+    "SALTARÍN": {
+      "sub": "El primer salt",
+      "desc": "Plataformes 2D de salt i dash: 8 mons, 65 nivells, caps finals i cares B. JavaScript pur, jugable al navegador i instal·lable com a PWA."
     }
   },
 
