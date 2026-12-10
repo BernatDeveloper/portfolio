@@ -88,7 +88,7 @@
 .pc.medium:nth-child(2) { grid-column: 1 / 3; grid-row: 1; }
 .pc.small:nth-child(4)  { grid-column: 3; grid-row: 1; }
 .pc.medium:nth-child(3) { grid-column: 4 / 6; grid-row: 1 / 3; }
-.pc.small:nth-child(5)  { grid-column: 6; grid-row: 1; }
+.pc.square:nth-child(5) { grid-column: 6; grid-row: 1; }
 .pc.small:nth-child(7)  { grid-column: 6; grid-row: 2; }
 .pc.small:nth-child(8)  { grid-column: 4; grid-row: 3; }
 .pc.medium:nth-child(6) { grid-column: 5 / 7; grid-row: 3; }
@@ -401,11 +401,6 @@
 #sk-c4 { transform: rotate(8deg)   translateX(30px);   transition: transform .7s .04s cubic-bezier(.25, .46, .45, .94); }
 #sk-c5 { transform: rotate(16deg)  translateX(60px);   transition: transform .7s cubic-bezier(.25, .46, .45, .94); }
 
-.pc.medium:nth-child(6):hover #sk-c1 { transform: rotate(-20deg) translateX(-85px); transition: transform .75s cubic-bezier(.34, 1.56, .64, 1); }
-.pc.medium:nth-child(6):hover #sk-c2 { transform: rotate(-11deg) translateX(-42px); transition: transform .75s .04s cubic-bezier(.34, 1.56, .64, 1); }
-.pc.medium:nth-child(6):hover #sk-c3 { transform: rotate(0deg)   translateY(-10px); transition: transform .75s .08s cubic-bezier(.34, 1.56, .64, 1); }
-.pc.medium:nth-child(6):hover #sk-c4 { transform: rotate(11deg)  translateX(42px);  transition: transform .75s .04s cubic-bezier(.34, 1.56, .64, 1); }
-.pc.medium:nth-child(6):hover #sk-c5 { transform: rotate(20deg)  translateX(85px);  transition: transform .75s cubic-bezier(.34, 1.56, .64, 1); }
 
 /* ── GYMTRACKER SVG ANIMATIONS ────────────────────────── */
 #gt-c1, #gt-c2, #gt-c3, #gt-c4 {
@@ -442,6 +437,7 @@
   .pc.featured,
   .pc.medium:nth-child(2),
   .pc.medium:nth-child(3),
+  .pc.square:nth-child(5),
   .pc.medium:nth-child(6) {
     grid-column: 1;
     grid-row: auto;
@@ -466,4 +462,30 @@
   .medium:nth-child(6) .pc-title {
     font-size: clamp(20px, 2.4vw, 42px);
   }
+
+  /* Single-column layout: every card title/subtitle uses the EVENTAPP (featured)
+     size, so the stack reads as one consistent list. */
+  .proj-grid .pc .pc-title { font-size: clamp(30px, 3.6vw, 66px); }
+  .proj-grid .pc .pc-sub { font-size: clamp(12px, 1.3vw, 20px); }
+}
+
+
+/* SKULL KING hover: cards fan out (original animation, now keyed by data-idx) */
+.pc[data-idx="1"]:hover #sk-c1 { transform: rotate(-20deg) translateX(-85px); transition: transform .75s cubic-bezier(.34, 1.56, .64, 1); }
+.pc[data-idx="1"]:hover #sk-c2 { transform: rotate(-11deg) translateX(-42px); transition: transform .75s .04s cubic-bezier(.34, 1.56, .64, 1); }
+.pc[data-idx="1"]:hover #sk-c3 { transform: rotate(0deg)   translateY(-10px); transition: transform .75s .08s cubic-bezier(.34, 1.56, .64, 1); }
+.pc[data-idx="1"]:hover #sk-c4 { transform: rotate(11deg)  translateX(42px);  transition: transform .75s .04s cubic-bezier(.34, 1.56, .64, 1); }
+.pc[data-idx="1"]:hover #sk-c5 { transform: rotate(20deg)  translateX(85px);  transition: transform .75s cubic-bezier(.34, 1.56, .64, 1); }
+
+/* ── SQUARE (1x1 project card: SKULL KING) ───────────── */
+/* Same anatomy as the other project cards, scaled to the 1x1 slot: compact
+   meta row and small title. Desktop grid only (>1100px). */
+@media (min-width: 1101px) {
+  .pc.square .pc-art { inset: 0; overflow: hidden; }
+  .pc.square .pc-art svg { transform: translateY(4%) scale(1.6); transform-origin: 50% 40%; }
+  .pc.square .pc-meta { padding: 10px 12px; }
+  .pc.square .pc-type { font-size: 8px; padding: 3px 7px; letter-spacing: .14em; }
+  .pc.square .pc-panel { padding: 18px 44px 10px 12px; }
+  .pc.square .pc-title { font-size: clamp(11px, 1.05vw, 16px); line-height: 1; white-space: nowrap; }
+  .pc.square .pc-sub { font-size: clamp(9px, .85vw, 12px); margin-top: 2px; }
 }

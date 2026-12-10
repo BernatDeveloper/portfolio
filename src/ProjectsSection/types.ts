@@ -1,4 +1,4 @@
-export type ProjectSize = 'featured' | 'medium' | 'small';
+export type ProjectSize = 'featured' | 'medium' | 'square' | 'small';
 
 export interface Project {
   idx: number;

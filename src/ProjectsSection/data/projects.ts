@@ -6,8 +6,8 @@ import { ArtGymTracker } from '../svg/ArtGymTracker';
 import { ArtHive } from '../svg/ArtHive';
 import { ArtBrand }    from '../svg/ArtBrand';
 import { ArtTiger }    from '../svg/ArtTiger';
-import { ArtReactTs }  from '../svg/ArtReactTs';
 import { ArtCampfire } from '../svg/ArtCampfire';
+import { ArtSaltarin } from '../svg/ArtSaltarin';
 
 export const PROJECTS: Project[] = [
   {
@@ -57,6 +57,29 @@ export const PROJECTS: Project[] = [
     size: 'small',
   },
   {
+    idx: 1,
+    num: '04',
+    type: 'Game · 2024',
+    title: 'SKULL KING',
+    sub: 'Score Tracker',
+    desc: 'Scorer para el juego de cartas Skull King. Calcula puntuaciones por ronda, lleva el historial de partidas y determina al ganador.',
+    tags: ['React', 'TypeScript', 'Zustand', 'PWA'],
+    size: 'square',
+    url: 'https://skull-king-nu.vercel.app',
+    repoUrl: 'https://github.com/BernatDeveloper/skull-king',
+  },
+  {
+    idx: 8,
+    num: '05',
+    type: 'Game · 2026',
+    title: 'SALTARÍN',
+    sub: 'El primer salto',
+    desc: 'Plataformas 2D de salto y dash: 8 mundos, 65 niveles, jefes y caras B. JavaScript puro con Canvas y Web Audio, instalable como PWA.',
+    tags: ['JavaScript', 'PWA', 'Claude'],
+    size: 'medium',
+    url: 'https://saltarin-primer-salto.vercel.app/',
+  },
+  {
     idx: 4,
     num: '05',
     type: 'Infra · 2022',
@@ -64,28 +87,6 @@ export const PROJECTS: Project[] = [
     sub: 'API Gateway',
     desc: 'High-performance gateway. 1M+ daily requests with intelligent caching and zero-downtime deployments.',
     tags: ['Go', 'Redis', 'Docker'],
-    size: 'small',
-  },
-  {
-    idx: 1,
-    num: '06',
-    type: 'Game · 2024',
-    title: 'SKULL KING',
-    sub: 'Score Tracker',
-    desc: 'Scorer para el juego de cartas Skull King. Calcula puntuaciones por ronda, lleva el historial de partidas y determina al ganador.',
-    tags: ['React', 'TypeScript', 'Zustand', 'PWA'],
-    size: 'medium',
-    url: 'https://skull-king-nu.vercel.app',
-    repoUrl: 'https://github.com/BernatDeveloper/skull-king',
-  },
-  {
-    idx: 6,
-    num: '07',
-    type: 'Tool · 2022',
-    title: 'FORGE',
-    sub: 'CI/CD Pipeline',
-    desc: 'Automated build and deployment pipeline with parallel job execution and one-click rollback.',
-    tags: ['Go', 'Docker', 'GitHub Actions'],
     size: 'small',
   },
   {
@@ -105,6 +106,7 @@ export const PROJECT_I18N_KEYS: Partial<Record<number, string>> = {
   1: 'SKULL KING',
   2: 'GYMTRACKER',
   5: 'HIVE',
+  8: 'SALTARÍN',
 };
 
 export const ART_MAP: Record<number, () => JSX.Element> = {
@@ -114,6 +116,6 @@ export const ART_MAP: Record<number, () => JSX.Element> = {
   3: ArtBrand,
   4: ArtTiger,
   5: ArtHive,
-  6: ArtReactTs,
+  8: ArtSaltarin,
   7: ArtCampfire,
 };
