@@ -46,7 +46,8 @@ function Defs({ prefix }: { prefix: string }) {
         .pc:hover .${prefix}-hero{transform:translate(18px,-16px)}
         .${prefix}-coin{transition:transform .5s ease}
         .pc:hover .${prefix}-coin{transform:translateY(-6px)}
-        .${prefix}-flow{animation:${prefix}flow 1.4s linear infinite}
+        .${prefix}-flow{animation:${prefix}flow 1.4s linear infinite;animation-play-state:paused}
+        .pc:hover .${prefix}-flow,.pc:focus-within .${prefix}-flow{animation-play-state:running}
         @keyframes ${prefix}flow{to{stroke-dashoffset:-28}}
       `}</style>
     </defs>
